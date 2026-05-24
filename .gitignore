@@ -1,0 +1,46 @@
+# ========== SENSITIVE FILES ==========
+**/application.properties
+!**/application-example.properties
+**/.env
+**/.env.local
+
+# ========== BACKEND ==========
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+logs/
+
+# ========== FRONTEND ==========
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+
+# ========== IDE ==========
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+*.swp
+*.swo
+
+# ========== DATABASE ==========
+*.db
+*.h2.db
+*.mv.db
+*.trace.db
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== OTHER ==========
+*.log
+*.tmp
+*.bak
